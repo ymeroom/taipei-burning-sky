@@ -1,23 +1,315 @@
 {
-  "generatedAt": "2026-12-05T22:24:56.431Z",
-  "trigger": "sunrise-run",
+  "generatedAt": "2026-12-06T16:05:51.298Z",
+  "trigger": "sunset-run",
   "locations": [
     {
       "id": "taipei",
       "name": "台北市中心",
       "events": {
         "sunset": {
-          "eventTime": "2026-12-06T17:04:00+08:00",
-          "score": 91,
-          "level": "大燒預警",
+          "eventTime": "2026-12-07T17:04:00+08:00",
+          "score": 45,
+          "level": "普通",
           "factors": [
             {
               "key": "canvas",
               "name": "中高雲畫布",
-              "value": "中高雲合計 54%",
-              "score": 40,
+              "value": "中高雲合計 100%",
+              "score": 0,
               "max": 40,
-              "reason": "中高雲量恰到好處，畫布漂亮"
+              "reason": "天空整片糊住，光透不進來"
+            },
+            {
+              "key": "lowCloud",
+              "name": "低雲阻擋",
+              "value": "低雲 20%",
+              "score": 18,
+              "max": 25,
+              "reason": "少量低雲，稍有遮擋"
+            },
+            {
+              "key": "clarity",
+              "name": "空氣通透度",
+              "value": "濕度 75%・能見度 28km",
+              "score": 8,
+              "max": 15,
+              "reason": "濕度或能見度普通，顏色打點折扣"
+            },
+            {
+              "key": "aerosol",
+              "name": "氣溶膠",
+              "value": "AOD 0.35",
+              "score": 9,
+              "max": 10,
+              "reason": "空氣偏髒，紅光會被壓暗"
+            },
+            {
+              "key": "rain",
+              "name": "降雨干擾",
+              "value": "降雨機率 2%",
+              "score": 10,
+              "max": 10,
+              "reason": "無降雨干擾"
+            }
+          ],
+          "lightPath": {
+            "azimuth": 245,
+            "pathLow": 10,
+            "centerLow": 35,
+            "points": [
+              {
+                "km": 40,
+                "low": 27
+              },
+              {
+                "km": 90,
+                "low": 9
+              },
+              {
+                "km": 150,
+                "low": 0
+              },
+              {
+                "km": 220,
+                "low": 0
+              },
+              {
+                "km": 300,
+                "low": 0
+              }
+            ]
+          }
+        },
+        "sunrise": {
+          "eventTime": "2026-12-07T06:25:00+08:00",
+          "score": 36,
+          "level": "普通",
+          "factors": [
+            {
+              "key": "canvas",
+              "name": "中高雲畫布",
+              "value": "中高雲合計 100%",
+              "score": 0,
+              "max": 40,
+              "reason": "天空整片糊住，光透不進來"
+            },
+            {
+              "key": "lowCloud",
+              "name": "低雲阻擋",
+              "value": "低雲 24%",
+              "score": 16,
+              "max": 25,
+              "reason": "少量低雲，稍有遮擋"
+            },
+            {
+              "key": "clarity",
+              "name": "空氣通透度",
+              "value": "濕度 97%・能見度 0km",
+              "score": 0,
+              "max": 15,
+              "reason": "空氣又濕又濁，色彩會很淡"
+            },
+            {
+              "key": "aerosol",
+              "name": "氣溶膠",
+              "value": "AOD 0.21",
+              "score": 10,
+              "max": 10,
+              "reason": "氣溶膠適中，散射出漂亮橘紅"
+            },
+            {
+              "key": "rain",
+              "name": "降雨干擾",
+              "value": "降雨機率 0%",
+              "score": 10,
+              "max": 10,
+              "reason": "無降雨干擾"
+            }
+          ],
+          "lightPath": {
+            "azimuth": 114,
+            "pathLow": 16,
+            "centerLow": 37,
+            "points": [
+              {
+                "km": 40,
+                "low": 3
+              },
+              {
+                "km": 90,
+                "low": 38
+              },
+              {
+                "km": 150,
+                "low": 14
+              },
+              {
+                "km": 220,
+                "low": 11
+              },
+              {
+                "km": 300,
+                "low": 8
+              }
+            ]
+          }
+        }
+      },
+      "outlook": [
+        {
+          "date": "2026-12-07",
+          "sunset": {
+            "time": "2026-12-07T17:04:00+08:00",
+            "score": 45
+          },
+          "sunrise": {
+            "time": "2026-12-07T06:25:00+08:00",
+            "score": 36
+          }
+        },
+        {
+          "date": "2026-12-08",
+          "sunset": {
+            "time": "2026-12-08T17:04:00+08:00",
+            "score": 42
+          },
+          "sunrise": {
+            "time": "2026-12-08T06:26:00+08:00",
+            "score": 48
+          }
+        },
+        {
+          "date": "2026-12-09",
+          "sunset": {
+            "time": "2026-12-09T17:04:00+08:00",
+            "score": 20
+          },
+          "sunrise": {
+            "time": "2026-12-09T06:27:00+08:00",
+            "score": 38
+          }
+        }
+      ]
+    },
+    {
+      "id": "tamsui",
+      "name": "淡水漁人碼頭",
+      "events": {
+        "sunset": {
+          "eventTime": "2026-12-07T17:04:00+08:00",
+          "score": 43,
+          "level": "普通",
+          "factors": [
+            {
+              "key": "canvas",
+              "name": "中高雲畫布",
+              "value": "中高雲合計 100%",
+              "score": 0,
+              "max": 40,
+              "reason": "天空整片糊住，光透不進來"
+            },
+            {
+              "key": "lowCloud",
+              "name": "低雲阻擋",
+              "value": "低雲 11%",
+              "score": 21,
+              "max": 25,
+              "reason": "少量低雲，稍有遮擋"
+            },
+            {
+              "key": "clarity",
+              "name": "空氣通透度",
+              "value": "濕度 80%・能見度 27km",
+              "score": 6,
+              "max": 15,
+              "reason": "濕度或能見度普通，顏色打點折扣"
+            },
+            {
+              "key": "aerosol",
+              "name": "氣溶膠",
+              "value": "AOD 0.35",
+              "score": 9,
+              "max": 10,
+              "reason": "空氣偏髒，紅光會被壓暗"
+            },
+            {
+              "key": "rain",
+              "name": "降雨干擾",
+              "value": "降雨機率 22%",
+              "score": 7,
+              "max": 10,
+              "reason": "有些降雨機率，可能攪局"
+            }
+          ],
+          "lightPath": {
+            "azimuth": 245,
+            "pathLow": 1,
+            "centerLow": 25,
+            "points": [
+              {
+                "km": 40,
+                "low": 2
+              },
+              {
+                "km": 90,
+                "low": 0
+              },
+              {
+                "km": 150,
+                "low": 0
+              },
+              {
+                "km": 220,
+                "low": 0
+              },
+              {
+                "km": 300,
+                "low": 1
+              }
+            ]
+          }
+        }
+      },
+      "outlook": [
+        {
+          "date": "2026-12-08",
+          "sunset": {
+            "time": "2026-12-08T17:05:00+08:00",
+            "score": 19
+          }
+        },
+        {
+          "date": "2026-12-09",
+          "sunset": {
+            "time": "2026-12-09T17:05:00+08:00",
+            "score": 53
+          }
+        },
+        {
+          "date": "2026-12-10",
+          "sunset": {
+            "time": "2026-12-10T17:05:00+08:00",
+            "score": 11
+          }
+        }
+      ]
+    },
+    {
+      "id": "gaomei",
+      "name": "高美濕地",
+      "events": {
+        "sunset": {
+          "eventTime": "2026-12-07T17:09:00+08:00",
+          "score": 51,
+          "level": "值得一看",
+          "factors": [
+            {
+              "key": "canvas",
+              "name": "中高雲畫布",
+              "value": "中高雲合計 92%",
+              "score": 4,
+              "max": 40,
+              "reason": "中高雲偏厚，陽光較難透入染色"
             },
             {
               "key": "lowCloud",
@@ -30,196 +322,7 @@
             {
               "key": "clarity",
               "name": "空氣通透度",
-              "value": "濕度 76%・能見度 16km",
-              "score": 8,
-              "max": 15,
-              "reason": "濕度或能見度普通，顏色打點折扣"
-            },
-            {
-              "key": "aerosol",
-              "name": "氣溶膠",
-              "value": "AOD 0.25",
-              "score": 10,
-              "max": 10,
-              "reason": "氣溶膠適中，散射出漂亮橘紅"
-            },
-            {
-              "key": "rain",
-              "name": "降雨干擾",
-              "value": "降雨機率 20%",
-              "score": 8,
-              "max": 10,
-              "reason": "有些降雨機率，可能攪局"
-            }
-          ],
-          "lightPath": {
-            "azimuth": 246,
-            "pathLow": 1,
-            "centerLow": 1,
-            "points": [
-              {
-                "km": 40,
-                "low": 1
-              },
-              {
-                "km": 90,
-                "low": 1
-              },
-              {
-                "km": 150,
-                "low": 0
-              },
-              {
-                "km": 220,
-                "low": 0
-              },
-              {
-                "km": 300,
-                "low": 0
-              }
-            ]
-          }
-        },
-        "sunrise": {
-          "eventTime": "2026-12-06T06:25:00+08:00",
-          "score": 77,
-          "level": "大燒預警",
-          "factors": [
-            {
-              "key": "canvas",
-              "name": "中高雲畫布",
-              "value": "中高雲合計 50%",
-              "score": 40,
-              "max": 40,
-              "reason": "中高雲量恰到好處，畫布漂亮"
-            },
-            {
-              "key": "lowCloud",
-              "name": "低雲阻擋",
-              "value": "低雲 21%",
-              "score": 17,
-              "max": 25,
-              "reason": "少量低雲，稍有遮擋"
-            },
-            {
-              "key": "clarity",
-              "name": "空氣通透度",
-              "value": "濕度 93%・能見度 1km",
-              "score": 0,
-              "max": 15,
-              "reason": "空氣又濕又濁，色彩會很淡"
-            },
-            {
-              "key": "aerosol",
-              "name": "氣溶膠",
-              "value": "AOD 0.20",
-              "score": 10,
-              "max": 10,
-              "reason": "氣溶膠適中，散射出漂亮橘紅"
-            },
-            {
-              "key": "rain",
-              "name": "降雨干擾",
-              "value": "降雨機率 0%",
-              "score": 10,
-              "max": 10,
-              "reason": "無降雨干擾"
-            }
-          ],
-          "lightPath": {
-            "azimuth": 114,
-            "pathLow": 30,
-            "centerLow": 8,
-            "points": [
-              {
-                "km": 40,
-                "low": 14
-              },
-              {
-                "km": 90,
-                "low": 91
-              },
-              {
-                "km": 150,
-                "low": 8
-              },
-              {
-                "km": 220,
-                "low": 6
-              },
-              {
-                "km": 300,
-                "low": 5
-              }
-            ]
-          }
-        }
-      },
-      "outlook": [
-        {
-          "date": "2026-12-06",
-          "sunset": {
-            "time": "2026-12-06T17:04:00+08:00",
-            "score": 91
-          },
-          "sunrise": {
-            "time": "2026-12-06T06:25:00+08:00",
-            "score": 77
-          }
-        },
-        {
-          "date": "2026-12-07",
-          "sunset": {
-            "time": "2026-12-07T17:04:00+08:00",
-            "score": 47
-          },
-          "sunrise": {
-            "time": "2026-12-07T06:25:00+08:00",
-            "score": 54
-          }
-        },
-        {
-          "date": "2026-12-08",
-          "sunset": {
-            "time": "2026-12-08T17:04:00+08:00",
-            "score": 61
-          },
-          "sunrise": {
-            "time": "2026-12-08T06:26:00+08:00",
-            "score": 78
-          }
-        }
-      ]
-    },
-    {
-      "id": "tamsui",
-      "name": "淡水漁人碼頭",
-      "events": {
-        "sunset": {
-          "eventTime": "2026-12-06T17:04:00+08:00",
-          "score": 72,
-          "level": "值得一看",
-          "factors": [
-            {
-              "key": "canvas",
-              "name": "中高雲畫布",
-              "value": "中高雲合計 72%",
-              "score": 26,
-              "max": 40,
-              "reason": "中高雲偏厚，陽光較難透入染色"
-            },
-            {
-              "key": "lowCloud",
-              "name": "低雲阻擋",
-              "value": "低雲 0%",
-              "score": 25,
-              "max": 25,
-              "reason": "低空乾淨，光路無阻"
-            },
-            {
-              "key": "clarity",
-              "name": "空氣通透度",
-              "value": "濕度 86%・能見度 18km",
+              "value": "濕度 86%・能見度 21km",
               "score": 4,
               "max": 15,
               "reason": "空氣又濕又濁，色彩會很淡"
@@ -227,7 +330,7 @@
             {
               "key": "aerosol",
               "name": "氣溶膠",
-              "value": "AOD 0.25",
+              "value": "AOD 0.22",
               "score": 10,
               "max": 10,
               "reason": "氣溶膠適中，散射出漂亮橘紅"
@@ -235,8 +338,8 @@
             {
               "key": "rain",
               "name": "降雨干擾",
-              "value": "降雨機率 24%",
-              "score": 7,
+              "value": "降雨機率 18%",
+              "score": 8,
               "max": 10,
               "reason": "有些降雨機率，可能攪局"
             }
@@ -244,7 +347,7 @@
           "lightPath": {
             "azimuth": 245,
             "pathLow": 0,
-            "centerLow": 1,
+            "centerLow": 3,
             "points": [
               {
                 "km": 40,
@@ -271,128 +374,25 @@
         }
       },
       "outlook": [
-        {
-          "date": "2026-12-07",
-          "sunset": {
-            "time": "2026-12-07T17:04:00+08:00",
-            "score": 41
-          }
-        },
-        {
-          "date": "2026-12-08",
-          "sunset": {
-            "time": "2026-12-08T17:05:00+08:00",
-            "score": 71
-          }
-        },
-        {
-          "date": "2026-12-09",
-          "sunset": {
-            "time": "2026-12-09T17:05:00+08:00",
-            "score": 10
-          }
-        }
-      ]
-    },
-    {
-      "id": "gaomei",
-      "name": "高美濕地",
-      "events": {
-        "sunset": {
-          "eventTime": "2026-12-06T17:09:00+08:00",
-          "score": 69,
-          "level": "值得一看",
-          "factors": [
-            {
-              "key": "canvas",
-              "name": "中高雲畫布",
-              "value": "中高雲合計 76%",
-              "score": 22,
-              "max": 40,
-              "reason": "中高雲偏厚，陽光較難透入染色"
-            },
-            {
-              "key": "lowCloud",
-              "name": "低雲阻擋",
-              "value": "低雲 3%",
-              "score": 24,
-              "max": 25,
-              "reason": "低空乾淨，光路無阻"
-            },
-            {
-              "key": "clarity",
-              "name": "空氣通透度",
-              "value": "濕度 77%・能見度 26km",
-              "score": 8,
-              "max": 15,
-              "reason": "濕度或能見度普通，顏色打點折扣"
-            },
-            {
-              "key": "aerosol",
-              "name": "氣溶膠",
-              "value": "AOD 0.15",
-              "score": 10,
-              "max": 10,
-              "reason": "氣溶膠適中，散射出漂亮橘紅"
-            },
-            {
-              "key": "rain",
-              "name": "降雨干擾",
-              "value": "降雨機率 40%",
-              "score": 5,
-              "max": 10,
-              "reason": "有些降雨機率，可能攪局"
-            }
-          ],
-          "lightPath": {
-            "azimuth": 246,
-            "pathLow": 6,
-            "centerLow": 0,
-            "points": [
-              {
-                "km": 40,
-                "low": 0
-              },
-              {
-                "km": 90,
-                "low": 0
-              },
-              {
-                "km": 150,
-                "low": 0
-              },
-              {
-                "km": 220,
-                "low": 0
-              },
-              {
-                "km": 300,
-                "low": 57
-              }
-            ]
-          }
-        }
-      },
-      "outlook": [
-        {
-          "date": "2026-12-07",
-          "sunset": {
-            "time": "2026-12-07T17:09:00+08:00",
-            "score": 37
-          }
-        },
         {
           "date": "2026-12-08",
           "sunset": {
             "time": "2026-12-08T17:09:00+08:00",
-            "score": 55
+            "score": 61
           }
         },
         {
           "date": "2026-12-09",
           "sunset": {
             "time": "2026-12-09T17:10:00+08:00",
-            "score": 26
+            "score": 53
+          }
+        },
+        {
+          "date": "2026-12-10",
+          "sunset": {
+            "time": "2026-12-10T17:10:00+08:00",
+            "score": 62
           }
         }
       ]
@@ -402,38 +402,38 @@
       "name": "望高寮",
       "events": {
         "sunrise": {
-          "eventTime": "2026-12-06T06:27:00+08:00",
-          "score": 69,
-          "level": "值得一看",
+          "eventTime": "2026-12-07T06:27:00+08:00",
+          "score": 42,
+          "level": "普通",
           "factors": [
             {
               "key": "canvas",
               "name": "中高雲畫布",
-              "value": "中高雲合計 73%",
-              "score": 25,
+              "value": "中高雲合計 100%",
+              "score": 0,
               "max": 40,
-              "reason": "中高雲偏厚，陽光較難透入染色"
+              "reason": "天空整片糊住，光透不進來"
             },
             {
               "key": "lowCloud",
               "name": "低雲阻擋",
-              "value": "低雲 14%",
-              "score": 20,
+              "value": "低雲 12%",
+              "score": 21,
               "max": 25,
               "reason": "少量低雲，稍有遮擋"
             },
             {
               "key": "clarity",
               "name": "空氣通透度",
-              "value": "濕度 78%・能見度 9km",
-              "score": 4,
+              "value": "濕度 70%・能見度 6km",
+              "score": 1,
               "max": 15,
               "reason": "空氣又濕又濁，色彩會很淡"
             },
             {
               "key": "aerosol",
               "name": "氣溶膠",
-              "value": "AOD 0.11",
+              "value": "AOD 0.09",
               "score": 10,
               "max": 10,
               "reason": "氣溶膠適中，散射出漂亮橘紅"
@@ -449,16 +449,16 @@
           ],
           "lightPath": {
             "azimuth": 114,
-            "pathLow": 23,
+            "pathLow": 20,
             "centerLow": 1,
             "points": [
               {
                 "km": 40,
-                "low": 2
+                "low": 6
               },
               {
                 "km": 90,
-                "low": 36
+                "low": 15
               },
               {
                 "km": 150,
@@ -466,11 +466,11 @@
               },
               {
                 "km": 220,
-                "low": 7
+                "low": 16
               },
               {
                 "km": 300,
-                "low": 15
+                "low": 9
               }
             ]
           }
@@ -478,24 +478,24 @@
       },
       "outlook": [
         {
-          "date": "2026-12-07",
-          "sunrise": {
-            "time": "2026-12-07T06:27:00+08:00",
-            "score": 44
-          }
-        },
-        {
           "date": "2026-12-08",
           "sunrise": {
             "time": "2026-12-08T06:28:00+08:00",
-            "score": 69
+            "score": 59
           }
         },
         {
           "date": "2026-12-09",
           "sunrise": {
             "time": "2026-12-09T06:29:00+08:00",
-            "score": 79
+            "score": 34
+          }
+        },
+        {
+          "date": "2026-12-10",
+          "sunrise": {
+            "time": "2026-12-10T06:29:00+08:00",
+            "score": 60
           }
         }
       ]
