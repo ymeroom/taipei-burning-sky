@@ -6416,5 +6416,53 @@
     "fullFrame": "frames/full/2026-12-06-gaomei-sunset.jpg",
     "camera": "高美濕地",
     "capturedAt": "2026-12-06T09:17:07.035Z"
+  },
+  {
+    "date": "2026-12-07",
+    "kind": "sunrise",
+    "location": "taipei",
+    "eventTime": "2026-12-07T06:25:00+08:00",
+    "predictedScore": 36,
+    "camWarmRatio": 0,
+    "camBrightRatio": 1,
+    "camBurnIndex": 0,
+    "frameDiffMean": 0.053,
+    "frameDiffMax": 46,
+    "frame": "frames/2026-12-07-taipei-sunrise.jpg",
+    "fullFrame": "frames/full/2026-12-07-taipei-sunrise.jpg",
+    "camera": "烘爐地",
+    "capturedAt": "2026-12-06T22:33:37.356Z"
+  },
+  {
+    "date": "2026-12-10",
+    "kind": "sunrise",
+    "location": "taipei",
+    "eventTime": "2026-12-10T06:27:00+08:00",
+    "predictedScore": 12,
+    "camWarmRatio": 0,
+    "camBrightRatio": 1,
+    "camBurnIndex": 0,
+    "frameDiffMean": 0.002,
+    "frameDiffMax": 26,
+    "frame": "frames/2026-12-10-taipei-sunrise.jpg",
+    "fullFrame": "frames/full/2026-12-10-taipei-sunrise.jpg",
+    "camera": "烘爐地",
+    "capturedAt": "2026-12-09T22:35:09.375Z"
+  },
+  {
+    "date": "2026-12-10",
+    "kind": "sunrise",
+    "location": "wanggaoliao",
+    "eventTime": "2026-12-10T06:29:00+08:00",
+    "predictedScore": 48,
+    "camWarmRatio": 0.039,
+    "camBrightRatio": 1,
+    "camBurnIndex": 10,
+    "frameDiffMean": 0.318,
+    "frameDiffMax": 80,
+    "frame": "frames/2026-12-10-wanggaoliao-sunrise.jpg",
+    "fullFrame": "frames/full/2026-12-10-wanggaoliao-sunrise.jpg",
+    "camera": "望高寮",
+    "capturedAt": "2026-12-09T22:37:06.632Z"
   }
 ]
