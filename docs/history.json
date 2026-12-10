@@ -13996,5 +13996,64 @@
         }
       }
     }
+  },
+  {
+    "ranAt": "2026-12-10T05:50:17.220Z",
+    "trigger": "sunrise-run",
+    "locations": {
+      "taipei": {
+        "sunsetScore": 20,
+        "sunsetTime": "2026-12-10T17:05:00+08:00",
+        "sunsetFactors": {
+          "canvas": 0,
+          "lowCloud": 0,
+          "clarity": 3,
+          "aerosol": 10,
+          "rain": 7
+        },
+        "sunriseScore": 12,
+        "sunriseTime": "2026-12-11T06:28:00+08:00",
+        "sunriseFactors": {
+          "canvas": 0,
+          "lowCloud": 0,
+          "clarity": 0,
+          "aerosol": 10,
+          "rain": 2
+        }
+      },
+      "tamsui": {
+        "sunsetScore": 15,
+        "sunsetTime": "2026-12-10T17:05:00+08:00",
+        "sunsetFactors": {
+          "canvas": 0,
+          "lowCloud": 0,
+          "clarity": 5,
+          "aerosol": 10,
+          "rain": 0
+        }
+      },
+      "gaomei": {
+        "sunsetScore": 33,
+        "sunsetTime": "2026-12-10T17:10:00+08:00",
+        "sunsetFactors": {
+          "canvas": 0,
+          "lowCloud": 14,
+          "clarity": 6,
+          "aerosol": 10,
+          "rain": 3
+        }
+      },
+      "wanggaoliao": {
+        "sunriseScore": 53,
+        "sunriseTime": "2026-12-11T06:30:00+08:00",
+        "sunriseFactors": {
+          "canvas": 30,
+          "lowCloud": 6,
+          "clarity": 0,
+          "aerosol": 10,
+          "rain": 7
+        }
+      }
+    }
   }
 ]
