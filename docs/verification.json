@@ -6706,5 +6706,53 @@
     "fullFrame": "frames/full/2026-12-13-gaomei-sunset.jpg",
     "camera": "高美濕地",
     "capturedAt": "2026-12-13T09:19:10.190Z"
+  },
+  {
+    "date": "2026-12-14",
+    "kind": "sunset",
+    "location": "tamsui",
+    "eventTime": "2026-12-14T17:06:00+08:00",
+    "predictedScore": 15,
+    "camWarmRatio": 0,
+    "camBrightRatio": 1,
+    "camBurnIndex": 0,
+    "frameDiffMean": 1.612,
+    "frameDiffMax": 196,
+    "frame": "frames/2026-12-14-tamsui-sunset.jpg",
+    "fullFrame": "frames/full/2026-12-14-tamsui-sunset.jpg",
+    "camera": "淡水漁人碼頭",
+    "capturedAt": "2026-12-14T09:14:10.942Z"
+  },
+  {
+    "date": "2026-12-14",
+    "kind": "sunset",
+    "location": "taipei",
+    "eventTime": "2026-12-14T17:06:00+08:00",
+    "predictedScore": 37,
+    "camWarmRatio": 0.007,
+    "camBrightRatio": 1,
+    "camBurnIndex": 2,
+    "frameDiffMean": 1.171,
+    "frameDiffMax": 68,
+    "frame": "frames/2026-12-14-taipei-sunset.jpg",
+    "fullFrame": "frames/full/2026-12-14-taipei-sunset.jpg",
+    "camera": "象山看台北",
+    "capturedAt": "2026-12-14T09:14:20.849Z"
+  },
+  {
+    "date": "2026-12-14",
+    "kind": "sunset",
+    "location": "gaomei",
+    "eventTime": "2026-12-14T17:11:00+08:00",
+    "predictedScore": 38,
+    "camWarmRatio": 0,
+    "camBrightRatio": 1,
+    "camBurnIndex": 0,
+    "frameDiffMean": 2.911,
+    "frameDiffMax": 115,
+    "frame": "frames/2026-12-14-gaomei-sunset.jpg",
+    "fullFrame": "frames/full/2026-12-14-gaomei-sunset.jpg",
+    "camera": "高美濕地",
+    "capturedAt": "2026-12-14T09:19:12.394Z"
   }
 ]
