@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T13:00:00.814Z",
-  "trigger": "sunset-run",
+  "generatedAt": "2026-12-20T19:25:40.838Z",
+  "trigger": "sunrise-run",
   "locations": [
     {
       "id": "taipei",
@@ -8,32 +8,32 @@
       "events": {
         "sunset": {
           "eventTime": "2026-12-21T17:09:00+08:00",
-          "score": 53,
-          "level": "值得一看",
+          "score": 82,
+          "level": "大燒預警",
           "factors": [
             {
               "key": "canvas",
               "name": "中高雲畫布",
-              "value": "中高雲合計 3%",
-              "score": 4,
+              "value": "中高雲合計 31%",
+              "score": 40,
               "max": 40,
-              "reason": "中高雲偏少，就算燒起來範圍也有限"
+              "reason": "中高雲量恰到好處，畫布漂亮"
             },
             {
               "key": "lowCloud",
               "name": "低雲阻擋",
-              "value": "低雲 26%",
-              "score": 16,
+              "value": "低雲 40%",
+              "score": 11,
               "max": 25,
-              "reason": "少量低雲，稍有遮擋"
+              "reason": "低雲偏多，地平線光線容易被擋"
             },
             {
               "key": "clarity",
               "name": "空氣通透度",
-              "value": "濕度 65%・能見度 30km",
-              "score": 13,
+              "value": "濕度 70%・能見度 30km",
+              "score": 11,
               "max": 15,
-              "reason": "空氣乾爽通透，顏色會很飽和"
+              "reason": "濕度或能見度普通，顏色打點折扣"
             },
             {
               "key": "aerosol",
@@ -54,35 +54,35 @@
           ],
           "lightPath": {
             "azimuth": 244,
-            "pathLow": 20,
-            "centerLow": 35,
+            "pathLow": 40,
+            "centerLow": 40,
             "points": [
               {
                 "km": 40,
-                "low": 26
+                "low": 44
               },
               {
                 "km": 90,
-                "low": 7
+                "low": 6
               },
               {
                 "km": 150,
-                "low": 3
+                "low": 18
               },
               {
                 "km": 220,
-                "low": 22
+                "low": 84
               },
               {
                 "km": 300,
-                "low": 63
+                "low": 87
               }
             ]
           }
         },
         "sunrise": {
           "eventTime": "2026-12-21T06:34:00+08:00",
-          "score": 27,
+          "score": 26,
           "level": "普通",
           "factors": [
             {
@@ -96,15 +96,15 @@
             {
               "key": "lowCloud",
               "name": "低雲阻擋",
-              "value": "低雲 68%",
-              "score": 1,
+              "value": "低雲 76%",
+              "score": 0,
               "max": 25,
-              "reason": "低雲偏多，地平線光線容易被擋"
+              "reason": "低雲封死地平線，光進不來"
             },
             {
               "key": "clarity",
               "name": "空氣通透度",
-              "value": "濕度 81%・能見度 14km",
+              "value": "濕度 82%・能見度 15km",
               "score": 6,
               "max": 15,
               "reason": "空氣又濕又濁，色彩會很淡"
@@ -128,28 +128,28 @@
           ],
           "lightPath": {
             "azimuth": 116,
-            "pathLow": 82,
-            "centerLow": 47,
+            "pathLow": 95,
+            "centerLow": 48,
             "points": [
               {
                 "km": 40,
-                "low": 90
+                "low": 96
               },
               {
                 "km": 90,
-                "low": 68
+                "low": 100
               },
               {
                 "km": 150,
-                "low": 99
+                "low": 100
               },
               {
                 "km": 220,
-                "low": 68
+                "low": 81
               },
               {
                 "km": 300,
-                "low": 78
+                "low": 88
               }
             ]
           }
@@ -160,33 +160,33 @@
           "date": "2026-12-21",
           "sunset": {
             "time": "2026-12-21T17:09:00+08:00",
-            "score": 53
+            "score": 82
           },
           "sunrise": {
             "time": "2026-12-21T06:34:00+08:00",
-            "score": 27
+            "score": 26
           }
         },
         {
           "date": "2026-12-22",
           "sunset": {
             "time": "2026-12-22T17:09:00+08:00",
-            "score": 67
+            "score": 82
           },
           "sunrise": {
             "time": "2026-12-22T06:34:00+08:00",
-            "score": 28
+            "score": 29
           }
         },
         {
           "date": "2026-12-23",
           "sunset": {
             "time": "2026-12-23T17:10:00+08:00",
-            "score": 91
+            "score": 58
           },
           "sunrise": {
             "time": "2026-12-23T06:35:00+08:00",
-            "score": 63
+            "score": 48
           }
         }
       ]
@@ -197,30 +197,30 @@
       "events": {
         "sunset": {
           "eventTime": "2026-12-21T17:09:00+08:00",
-          "score": 40,
-          "level": "普通",
+          "score": 65,
+          "level": "值得一看",
           "factors": [
             {
               "key": "canvas",
               "name": "中高雲畫布",
-              "value": "中高雲合計 0%",
-              "score": 0,
+              "value": "中高雲合計 17%",
+              "score": 27,
               "max": 40,
               "reason": "中高雲偏少，就算燒起來範圍也有限"
             },
             {
               "key": "lowCloud",
               "name": "低雲阻擋",
-              "value": "低雲 52%",
-              "score": 6,
+              "value": "低雲 57%",
+              "score": 5,
               "max": 25,
               "reason": "低雲偏多，地平線光線容易被擋"
             },
             {
               "key": "clarity",
               "name": "空氣通透度",
-              "value": "濕度 58%・能見度 32km",
-              "score": 15,
+              "value": "濕度 64%・能見度 29km",
+              "score": 13,
               "max": 15,
               "reason": "空氣乾爽通透，顏色會很飽和"
             },
@@ -235,36 +235,36 @@
             {
               "key": "rain",
               "name": "降雨干擾",
-              "value": "降雨機率 12%",
-              "score": 9,
+              "value": "降雨機率 4%",
+              "score": 10,
               "max": 10,
-              "reason": "有些降雨機率，可能攪局"
+              "reason": "無降雨干擾"
             }
           ],
           "lightPath": {
             "azimuth": 244,
-            "pathLow": 52,
-            "centerLow": 53,
+            "pathLow": 59,
+            "centerLow": 54,
             "points": [
               {
                 "km": 40,
-                "low": 51
+                "low": 75
               },
               {
                 "km": 90,
-                "low": 17
+                "low": 26
               },
               {
                 "km": 150,
-                "low": 74
+                "low": 33
               },
               {
                 "km": 220,
-                "low": 69
+                "low": 100
               },
               {
                 "km": 300,
-                "low": 75
+                "low": 87
               }
             ]
           }
@@ -275,21 +275,21 @@
           "date": "2026-12-22",
           "sunset": {
             "time": "2026-12-22T17:10:00+08:00",
-            "score": 71
+            "score": 76
           }
         },
         {
           "date": "2026-12-23",
           "sunset": {
             "time": "2026-12-23T17:10:00+08:00",
-            "score": 55
+            "score": 59
           }
         },
         {
           "date": "2026-12-24",
           "sunset": {
             "time": "2026-12-24T17:11:00+08:00",
-            "score": 56
+            "score": 92
           }
         }
       ]
@@ -300,21 +300,21 @@
       "events": {
         "sunset": {
           "eventTime": "2026-12-21T17:14:00+08:00",
-          "score": 69,
-          "level": "值得一看",
+          "score": 88,
+          "level": "大燒預警",
           "factors": [
             {
               "key": "canvas",
               "name": "中高雲畫布",
-              "value": "中高雲合計 13%",
-              "score": 20,
+              "value": "中高雲合計 27%",
+              "score": 40,
               "max": 40,
-              "reason": "中高雲偏少，就算燒起來範圍也有限"
+              "reason": "中高雲量恰到好處，畫布漂亮"
             },
             {
               "key": "lowCloud",
               "name": "低雲阻擋",
-              "value": "低雲 26%",
+              "value": "低雲 25%",
               "score": 16,
               "max": 25,
               "reason": "少量低雲，稍有遮擋"
@@ -323,7 +323,7 @@
               "key": "clarity",
               "name": "空氣通透度",
               "value": "濕度 66%・能見度 30km",
-              "score": 13,
+              "score": 12,
               "max": 15,
               "reason": "空氣乾爽通透，顏色會很飽和"
             },
@@ -338,7 +338,7 @@
             {
               "key": "rain",
               "name": "降雨干擾",
-              "value": "降雨機率 4%",
+              "value": "降雨機率 2%",
               "score": 10,
               "max": 10,
               "reason": "無降雨干擾"
@@ -346,28 +346,28 @@
           ],
           "lightPath": {
             "azimuth": 245,
-            "pathLow": 43,
+            "pathLow": 40,
             "centerLow": 1,
             "points": [
               {
                 "km": 40,
-                "low": 7
+                "low": 2
               },
               {
                 "km": 90,
-                "low": 17
+                "low": 6
               },
               {
                 "km": 150,
-                "low": 81
+                "low": 100
               },
               {
                 "km": 220,
-                "low": 90
+                "low": 85
               },
               {
                 "km": 300,
-                "low": 68
+                "low": 54
               }
             ]
           }
@@ -378,21 +378,21 @@
           "date": "2026-12-22",
           "sunset": {
             "time": "2026-12-22T17:15:00+08:00",
-            "score": 83
+            "score": 52
           }
         },
         {
           "date": "2026-12-23",
           "sunset": {
             "time": "2026-12-23T17:15:00+08:00",
-            "score": 80
+            "score": 81
           }
         },
         {
           "date": "2026-12-24",
           "sunset": {
             "time": "2026-12-24T17:16:00+08:00",
-            "score": 51
+            "score": 50
           }
         }
       ]
@@ -403,7 +403,7 @@
       "events": {
         "sunrise": {
           "eventTime": "2026-12-21T06:36:00+08:00",
-          "score": 34,
+          "score": 33,
           "level": "普通",
           "factors": [
             {
@@ -425,8 +425,8 @@
             {
               "key": "clarity",
               "name": "空氣通透度",
-              "value": "濕度 81%・能見度 26km",
-              "score": 6,
+              "value": "濕度 82%・能見度 24km",
+              "score": 5,
               "max": 15,
               "reason": "空氣又濕又濁，色彩會很淡"
             },
@@ -450,7 +450,7 @@
           "lightPath": {
             "azimuth": 115,
             "pathLow": 80,
-            "centerLow": 1,
+            "centerLow": 2,
             "points": [
               {
                 "km": 40,
@@ -458,19 +458,19 @@
               },
               {
                 "km": 90,
-                "low": 40
+                "low": 51
               },
               {
                 "km": 150,
-                "low": 100
+                "low": 76
               },
               {
                 "km": 220,
-                "low": 78
+                "low": 94
               },
               {
                 "km": 300,
-                "low": 94
+                "low": 81
               }
             ]
           }
@@ -481,21 +481,21 @@
           "date": "2026-12-22",
           "sunrise": {
             "time": "2026-12-22T06:36:00+08:00",
-            "score": 42
+            "score": 29
           }
         },
         {
           "date": "2026-12-23",
           "sunrise": {
             "time": "2026-12-23T06:37:00+08:00",
-            "score": 65
+            "score": 35
           }
         },
         {
           "date": "2026-12-24",
           "sunrise": {
             "time": "2026-12-24T06:37:00+08:00",
-            "score": 28
+            "score": 25
           }
         }
       ]
