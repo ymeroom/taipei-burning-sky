@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T14:45:34.603Z",
-  "trigger": "sunset-run",
+  "generatedAt": "2026-12-22T20:55:12.749Z",
+  "trigger": "sunrise-run",
   "locations": [
     {
       "id": "taipei",
@@ -8,7 +8,7 @@
       "events": {
         "sunset": {
           "eventTime": "2026-12-23T17:10:00+08:00",
-          "score": 59,
+          "score": 60,
           "level": "值得一看",
           "factors": [
             {
@@ -46,8 +46,8 @@
             {
               "key": "rain",
               "name": "降雨干擾",
-              "value": "降雨機率 8%",
-              "score": 9,
+              "value": "降雨機率 2%",
+              "score": 10,
               "max": 10,
               "reason": "無降雨干擾"
             }
@@ -120,7 +120,7 @@
             {
               "key": "rain",
               "name": "降雨干擾",
-              "value": "降雨機率 0%",
+              "value": "降雨機率 1%",
               "score": 10,
               "max": 10,
               "reason": "無降雨干擾"
@@ -160,7 +160,7 @@
           "date": "2026-12-23",
           "sunset": {
             "time": "2026-12-23T17:10:00+08:00",
-            "score": 59
+            "score": 60
           },
           "sunrise": {
             "time": "2026-12-23T06:35:00+08:00",
@@ -175,14 +175,14 @@
           },
           "sunrise": {
             "time": "2026-12-24T06:35:00+08:00",
-            "score": 35
+            "score": 34
           }
         },
         {
           "date": "2026-12-25",
           "sunset": {
             "time": "2026-12-25T17:11:00+08:00",
-            "score": 15
+            "score": 16
           },
           "sunrise": {
             "time": "2026-12-25T06:36:00+08:00",
@@ -235,10 +235,10 @@
             {
               "key": "rain",
               "name": "降雨干擾",
-              "value": "降雨機率 12%",
+              "value": "降雨機率 8%",
               "score": 9,
               "max": 10,
-              "reason": "有些降雨機率，可能攪局"
+              "reason": "無降雨干擾"
             }
           ],
           "lightPath": {
@@ -275,7 +275,7 @@
           "date": "2026-12-24",
           "sunset": {
             "time": "2026-12-24T17:11:00+08:00",
-            "score": 55
+            "score": 54
           }
         },
         {
@@ -441,7 +441,7 @@
             {
               "key": "rain",
               "name": "降雨干擾",
-              "value": "降雨機率 6%",
+              "value": "降雨機率 4%",
               "score": 9,
               "max": 10,
               "reason": "無降雨干擾"
@@ -495,7 +495,7 @@
           "date": "2026-12-26",
           "sunrise": {
             "time": "2026-12-26T06:38:00+08:00",
-            "score": 42
+            "score": 44
           }
         }
       ]
