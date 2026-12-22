@@ -6786,5 +6786,37 @@
     "fullFrame": "frames/full/2026-12-21-taipei-sunset.jpg",
     "camera": "象山看台北",
     "capturedAt": "2026-12-21T09:17:18.708Z"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "sunrise",
+    "location": "taipei",
+    "eventTime": "2026-12-23T06:35:00+08:00",
+    "predictedScore": 83,
+    "camWarmRatio": 0.034,
+    "camBrightRatio": 0.966,
+    "camBurnIndex": 9,
+    "frameDiffMean": 0.235,
+    "frameDiffMax": 58,
+    "frame": "frames/2026-12-23-taipei-sunrise.jpg",
+    "fullFrame": "frames/full/2026-12-23-taipei-sunrise.jpg",
+    "camera": "烘爐地",
+    "capturedAt": "2026-12-22T22:43:35.154Z"
+  },
+  {
+    "date": "2026-12-23",
+    "kind": "sunrise",
+    "location": "wanggaoliao",
+    "eventTime": "2026-12-23T06:37:00+08:00",
+    "predictedScore": 40,
+    "camWarmRatio": 0,
+    "camBrightRatio": 1,
+    "camBurnIndex": 0,
+    "frameDiffMean": 0.533,
+    "frameDiffMax": 17,
+    "frame": "frames/2026-12-23-wanggaoliao-sunrise.jpg",
+    "fullFrame": "frames/full/2026-12-23-wanggaoliao-sunrise.jpg",
+    "camera": "望高寮",
+    "capturedAt": "2026-12-22T22:45:36.504Z"
   }
 ]
