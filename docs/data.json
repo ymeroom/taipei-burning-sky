@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T15:01:17.396Z",
-  "trigger": "sunset-run",
+  "generatedAt": "2026-12-31T21:27:35.613Z",
+  "trigger": "sunrise-run",
   "locations": [
     {
       "id": "taipei",
@@ -8,7 +8,7 @@
       "events": {
         "sunset": {
           "eventTime": "2027-01-01T17:15:00+08:00",
-          "score": 27,
+          "score": 32,
           "level": "普通",
           "factors": [
             {
@@ -22,18 +22,18 @@
             {
               "key": "lowCloud",
               "name": "低雲阻擋",
-              "value": "低雲 62%",
-              "score": 3,
+              "value": "低雲 65%",
+              "score": 2,
               "max": 25,
               "reason": "低雲偏多，地平線光線容易被擋"
             },
             {
               "key": "clarity",
               "name": "空氣通透度",
-              "value": "濕度 70%・能見度 11km",
-              "score": 6,
+              "value": "濕度 66%・能見度 30km",
+              "score": 12,
               "max": 15,
-              "reason": "空氣又濕又濁，色彩會很淡"
+              "reason": "空氣乾爽通透，顏色會很飽和"
             },
             {
               "key": "aerosol",
@@ -54,28 +54,28 @@
           ],
           "lightPath": {
             "azimuth": 245,
-            "pathLow": 37,
-            "centerLow": 99,
+            "pathLow": 43,
+            "centerLow": 98,
             "points": [
               {
                 "km": 40,
-                "low": 99
+                "low": 86
               },
               {
                 "km": 90,
-                "low": 3
+                "low": 15
               },
               {
                 "km": 150,
-                "low": 7
+                "low": 33
               },
               {
                 "km": 220,
-                "low": 22
+                "low": 26
               },
               {
                 "km": 300,
-                "low": 21
+                "low": 29
               }
             ]
           }
@@ -88,7 +88,7 @@
             {
               "key": "canvas",
               "name": "中高雲畫布",
-              "value": "中高雲合計 100%",
+              "value": "中高雲合計 99%",
               "score": 0,
               "max": 40,
               "reason": "天空整片糊住，光透不進來"
@@ -96,7 +96,7 @@
             {
               "key": "lowCloud",
               "name": "低雲阻擋",
-              "value": "低雲 94%",
+              "value": "低雲 98%",
               "score": 0,
               "max": 25,
               "reason": "低雲封死地平線，光進不來"
@@ -104,7 +104,7 @@
             {
               "key": "clarity",
               "name": "空氣通透度",
-              "value": "濕度 81%・能見度 14km",
+              "value": "濕度 80%・能見度 13km",
               "score": 6,
               "max": 15,
               "reason": "濕度或能見度普通，顏色打點折扣"
@@ -128,16 +128,16 @@
           ],
           "lightPath": {
             "azimuth": 115,
-            "pathLow": 98,
-            "centerLow": 89,
+            "pathLow": 99,
+            "centerLow": 97,
             "points": [
               {
                 "km": 40,
-                "low": 100
+                "low": 99
               },
               {
                 "km": 90,
-                "low": 100
+                "low": 99
               },
               {
                 "km": 150,
@@ -145,11 +145,11 @@
               },
               {
                 "km": 220,
-                "low": 87
+                "low": 97
               },
               {
                 "km": 300,
-                "low": 99
+                "low": 98
               }
             ]
           }
@@ -160,7 +160,7 @@
           "date": "2027-01-01",
           "sunset": {
             "time": "2027-01-01T17:15:00+08:00",
-            "score": 27
+            "score": 32
           },
           "sunrise": {
             "time": "2027-01-01T06:38:00+08:00",
@@ -171,18 +171,18 @@
           "date": "2027-01-02",
           "sunset": {
             "time": "2027-01-02T17:16:00+08:00",
-            "score": 33
+            "score": 37
           },
           "sunrise": {
             "time": "2027-01-02T06:39:00+08:00",
-            "score": 15
+            "score": 14
           }
         },
         {
           "date": "2027-01-03",
           "sunset": {
             "time": "2027-01-03T17:16:00+08:00",
-            "score": 33
+            "score": 37
           },
           "sunrise": {
             "time": "2027-01-03T06:39:00+08:00",
@@ -197,29 +197,29 @@
       "events": {
         "sunset": {
           "eventTime": "2027-01-01T17:15:00+08:00",
-          "score": 44,
-          "level": "普通",
+          "score": 75,
+          "level": "大燒預警",
           "factors": [
             {
               "key": "canvas",
               "name": "中高雲畫布",
-              "value": "中高雲合計 100%",
-              "score": 0,
+              "value": "中高雲合計 39%",
+              "score": 40,
               "max": 40,
-              "reason": "天空整片糊住，光透不進來"
+              "reason": "中高雲量恰到好處，畫布漂亮"
             },
             {
               "key": "lowCloud",
               "name": "低雲阻擋",
-              "value": "低雲 34%",
-              "score": 13,
+              "value": "低雲 58%",
+              "score": 4,
               "max": 25,
               "reason": "低雲偏多，地平線光線容易被擋"
             },
             {
               "key": "clarity",
               "name": "空氣通透度",
-              "value": "濕度 64%・能見度 30km",
+              "value": "濕度 62%・能見度 30km",
               "score": 14,
               "max": 15,
               "reason": "空氣乾爽通透，顏色會很飽和"
@@ -243,28 +243,28 @@
           ],
           "lightPath": {
             "azimuth": 245,
-            "pathLow": 20,
-            "centerLow": 55,
+            "pathLow": 32,
+            "centerLow": 97,
             "points": [
               {
                 "km": 40,
-                "low": 20
+                "low": 51
               },
               {
                 "km": 90,
-                "low": 44
+                "low": 47
               },
               {
                 "km": 150,
-                "low": 7
+                "low": 12
               },
               {
                 "km": 220,
-                "low": 4
+                "low": 18
               },
               {
                 "km": 300,
-                "low": 7
+                "low": 1
               }
             ]
           }
@@ -275,21 +275,21 @@
           "date": "2027-01-02",
           "sunset": {
             "time": "2027-01-02T17:16:00+08:00",
-            "score": 62
+            "score": 90
           }
         },
         {
           "date": "2027-01-03",
           "sunset": {
             "time": "2027-01-03T17:17:00+08:00",
-            "score": 38
+            "score": 62
           }
         },
         {
           "date": "2027-01-04",
           "sunset": {
             "time": "2027-01-04T17:18:00+08:00",
-            "score": 45
+            "score": 52
           }
         }
       ]
@@ -300,29 +300,29 @@
       "events": {
         "sunset": {
           "eventTime": "2027-01-01T17:20:00+08:00",
-          "score": 52,
+          "score": 67,
           "level": "值得一看",
           "factors": [
             {
               "key": "canvas",
               "name": "中高雲畫布",
-              "value": "中高雲合計 94%",
-              "score": 2,
+              "value": "中高雲合計 11%",
+              "score": 18,
               "max": 40,
-              "reason": "中高雲偏厚，陽光較難透入染色"
+              "reason": "中高雲偏少，就算燒起來範圍也有限"
             },
             {
               "key": "lowCloud",
               "name": "低雲阻擋",
-              "value": "低雲 17%",
-              "score": 19,
+              "value": "低雲 19%",
+              "score": 18,
               "max": 25,
               "reason": "少量低雲，稍有遮擋"
             },
             {
               "key": "clarity",
               "name": "空氣通透度",
-              "value": "濕度 69%・能見度 29km",
+              "value": "濕度 68%・能見度 28km",
               "score": 11,
               "max": 15,
               "reason": "濕度或能見度普通，顏色打點折扣"
@@ -346,28 +346,28 @@
           ],
           "lightPath": {
             "azimuth": 245,
-            "pathLow": 27,
-            "centerLow": 1,
+            "pathLow": 30,
+            "centerLow": 2,
             "points": [
               {
                 "km": 40,
-                "low": 3
+                "low": 9
               },
               {
                 "km": 90,
-                "low": 40
+                "low": 44
               },
               {
                 "km": 150,
-                "low": 53
+                "low": 55
               },
               {
                 "km": 220,
-                "low": 36
+                "low": 32
               },
               {
                 "km": 300,
-                "low": 4
+                "low": 1
               }
             ]
           }
@@ -378,21 +378,21 @@
           "date": "2027-01-02",
           "sunset": {
             "time": "2027-01-02T17:21:00+08:00",
-            "score": 90
+            "score": 96
           }
         },
         {
           "date": "2027-01-03",
           "sunset": {
             "time": "2027-01-03T17:22:00+08:00",
-            "score": 94
+            "score": 96
           }
         },
         {
           "date": "2027-01-04",
           "sunset": {
             "time": "2027-01-04T17:22:00+08:00",
-            "score": 42
+            "score": 38
           }
         }
       ]
@@ -403,29 +403,29 @@
       "events": {
         "sunrise": {
           "eventTime": "2027-01-01T06:40:00+08:00",
-          "score": 54,
+          "score": 64,
           "level": "值得一看",
           "factors": [
             {
               "key": "canvas",
               "name": "中高雲畫布",
-              "value": "中高雲合計 15%",
-              "score": 25,
+              "value": "中高雲合計 20%",
+              "score": 33,
               "max": 40,
               "reason": "中高雲偏少，就算燒起來範圍也有限"
             },
             {
               "key": "lowCloud",
               "name": "低雲阻擋",
-              "value": "低雲 72%",
-              "score": 0,
+              "value": "低雲 63%",
+              "score": 2,
               "max": 25,
-              "reason": "低雲封死地平線，光進不來"
+              "reason": "低雲偏多，地平線光線容易被擋"
             },
             {
               "key": "clarity",
               "name": "空氣通透度",
-              "value": "濕度 73%・能見度 26km",
+              "value": "濕度 73%・能見度 25km",
               "score": 9,
               "max": 15,
               "reason": "濕度或能見度普通，顏色打點折扣"
@@ -449,12 +449,12 @@
           ],
           "lightPath": {
             "azimuth": 115,
-            "pathLow": 98,
-            "centerLow": 32,
+            "pathLow": 99,
+            "centerLow": 10,
             "points": [
               {
                 "km": 40,
-                "low": 94
+                "low": 99
               },
               {
                 "km": 90,
@@ -462,15 +462,15 @@
               },
               {
                 "km": 150,
-                "low": 100
+                "low": 99
               },
               {
                 "km": 220,
-                "low": 100
+                "low": 98
               },
               {
                 "km": 300,
-                "low": 95
+                "low": 100
               }
             ]
           }
@@ -481,14 +481,14 @@
           "date": "2027-01-02",
           "sunrise": {
             "time": "2027-01-02T06:40:00+08:00",
-            "score": 33
+            "score": 36
           }
         },
         {
           "date": "2027-01-03",
           "sunrise": {
             "time": "2027-01-03T06:41:00+08:00",
-            "score": 52
+            "score": 46
           }
         },
         {
